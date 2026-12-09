@@ -1,0 +1,108 @@
+# Safe Booking
+## Applicazione web sicura sviluppata con Flask.
+
+### Obiettivo
+Realizzare un sistema di autenticazione e gestione prenotazioni rispettando le principali pratiche di sicurezza web:
+
+- autenticazione utenti
+- autorizzazione tramite ruoli
+- protezione CSRF
+- protezione SQL Injection
+- protezione XSS
+- rate limiting
+- controllo ownership delle risorse
+- Tecnologie utilizzate
+- Python
+- Flask
+- SQLite
+- Jinja2
+- HTML
+- CSS
+- Struttura del progetto
+## auth
+Gestione registrazione, login e logout.
+
+## main
+Gestione home page, profilo e prenotazioni.
+
+## admin
+Dashboard amministrativa.
+
+## Installazione
+Creare ambiente virtuale:
+
+python -m venv venv
+-----------------------------------------------------------------
+# Organizzazione del Progetto
+L'applicazione è organizzata tramite Blueprint Flask.
+
+## auth
+Autenticazione degli utenti.
+
+## main
+Funzionalità generali e profilo utente.
+
+## admin
+Dashboard e funzionalità riservate agli amministratori.
+
+Questa struttura facilita la manutenzione e l'espansione futura del progetto.
+----------------------------------------------------------------------
+## Prima Route
+È stata implementata una prima route "/" di test per verificare il corretto funzionamento dell'applicazione Flask e del sistema Blueprint.
+-------------------------------------------------------------------------
+# Database
+L'applicazione utilizza SQLite come database relazionale.
+
+Tabelle previste:
+
+- roles
+- users
+- bookings
+
+### Relazioni:
+
+roles -> users
+
+users -> bookings
+
+Le relazioni permettono di implementare ruoli, autorizzazioni e controllo ownership delle risorse.
+----------------------------------------------------------------------------------------------------
+
+# Punto 2 - Database Relazionale
+È stato scelto SQLite come database.
+
+Motivazione:
+
+- semplicità di utilizzo
+- nessun server aggiuntivo richiesto
+- adatto ad applicazioni didattiche Flask
+
+### Tabelle previste
+- roles
+Contiene i ruoli dell'applicazione.
+
+- users
+Contiene gli utenti registrati.
+
+- bookings
+Contiene le prenotazioni create dagli utenti.
+
+### Relazioni
+roles -> users
+users -> bookings
+
+# Database Relazionale
+Sono state implementate tre tabelle:
+
+## roles
+Contiene i ruoli dell'applicazione.
+
+## users
+Contiene gli utenti registrati.
+
+## bookings
+Contiene le prenotazioni.
+
+## Relazioni
+roles -> users
+users -> bookings
