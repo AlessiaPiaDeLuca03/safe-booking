@@ -149,3 +149,16 @@ verrà implementata manualmente.
 
 ### Motivazione:
 comprendere il funzionamento interno dei meccanismi di sicurezza.
+
+
+--------------------------------------------------------------------------------------------
+## Versionamento
+Creato primo commit del progetto.
+
+### Contenuto:
+- setup ambiente
+- blueprint
+- database relazionale
+- template iniziali
+
+Codice salvato sul repository GitHub nel branch di sviluppo.
