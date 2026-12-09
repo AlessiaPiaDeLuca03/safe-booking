@@ -115,3 +115,37 @@ Sono stati creati:
 
 ## Motivazione:
 ridurre la duplicazione del codice HTML e centralizzare gli elementi comuni dell'interfaccia.
+-----------------------------------------------------------------------------------------------
+# Template Jinja2
+### Implementati:
+
+- base.html
+- index.html
+- register.html
+- login.html
+- profile.html
+- admin-dashboard.html
+
+## Componenti Riutilizzabili
+### Implementati:
+
+- navbar.html
+- footer.html
+Scelta effettuata per evitare duplicazione del codice HTML.
+
+## Flash Messages
+La gestione dei messaggi flash è centralizzata in base.html.
+
+## Motivazione:
+tutte le pagine mostrano automaticamente messaggi di successo, errore o avviso.
+------------------------------------------------------------------------------------
+## Scelte Architetturali
+Non è stato utilizzato Flask-WTF.
+
+### La gestione:
+- CSRF
+- validazione input
+verrà implementata manualmente.
+
+### Motivazione:
+comprendere il funzionamento interno dei meccanismi di sicurezza.

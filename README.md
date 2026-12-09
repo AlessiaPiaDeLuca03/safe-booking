@@ -106,3 +106,28 @@ Contiene le prenotazioni.
 ## Relazioni
 roles -> users
 users -> bookings
+
+--------------------------------------------------------------------
+# Template
+È stato utilizzato il sistema di template Jinja2.
+
+### Template principali
+- base.html
+- index.html
+- register.html
+- login.html
+- profile.html
+- admin-dashboard.html
+
+### Componenti
+- navbar.html
+- footer.html
+
+### Vantaggi
+- riutilizzo del codice
+- maggiore manutenibilità
+- struttura uniforme dell'interfaccia
+--------------------------------------------------------------------------------
+## Sicurezza
+Per motivi didattici non vengono utilizzate estensioni come Flask-WTF.
+La validazione dei dati e la protezione CSRF sono implementate manualmente.
