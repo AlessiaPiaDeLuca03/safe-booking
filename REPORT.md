@@ -162,3 +162,57 @@ Creato primo commit del progetto.
 - template iniziali
 
 Codice salvato sul repository GitHub nel branch di sviluppo.
+------------------------------------------------------------------------------------
+# Validazione Username
+È stata implementata una funzione dedicata alla validazione dello username.
+
+## Controlli effettuati:
+- lunghezza minima di 3 caratteri
+- utilizzo esclusivo di lettere, numeri e spazi
+
+# Motivazione:
+Limitare i caratteri accettati riduce l'inserimento di dati non conformi e costituisce un primo livello di protezione dell'applicazione.
+------------------------------------------------------------------------------------
+# Validazione Email
+È stata implementata una funzione di validazione dedicata agli indirizzi email.
+
+## Controlli effettuati:
+- presenza del simbolo @
+- presenza del dominio
+- presenza dell'estensione finale
+
+## Motivazione:
+Bloccare indirizzi chiaramente non validi prima del salvataggio nel database migliora la qualità dei dati e l'affidabilità dell'applicazione.
+--------------------------------------------------------------------------------------
+# Validazione Password
+La password viene validata lato server prima del salvataggio.
+
+## Requisiti:
+- minimo 8 caratteri
+- almeno una lettera maiuscola
+- almeno una lettera minuscola
+- almeno un numero
+- almeno un simbolo
+
+### Sono stati esclusi alcuni caratteri e sequenze considerate rischiose nell'ottica della prevenzione degli input malevoli:
+- '
+- "
+- ;
+
+## Motivazione:
+L'obiettivo è aumentare la robustezza delle credenziali e ridurre il rischio derivante da input potenzialmente pericolosi.
+-----------------------------------------------------------------------------------------
+# Verifica Conferma Password
+È stato implementato un controllo che confronta password e conferma_password.
+
+## Motivazione:
+Ridurre errori di digitazione durante la registrazione ed evitare la creazione di account con credenziali non correttamente inserite dall'utente.
+-----------------------------------------------------------------------------------------
+
+# Normalizzazione Input
+Per garantire uniformità dei dati archiviati nel database è stata implementata una fase di normalizzazione.
+
+## Operazioni effettuate:
+- rimozione degli spazi iniziali e finali
+- conversione in minuscolo di username ed email
+La password non viene alterata per preservare esattamente il valore scelto dall'utente.

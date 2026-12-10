@@ -131,3 +131,43 @@ users -> bookings
 ## Sicurezza
 Per motivi didattici non vengono utilizzate estensioni come Flask-WTF.
 La validazione dei dati e la protezione CSRF sono implementate manualmente.
+---------------------------------------------------------------------------------
+# Validazione Username
+Lo username viene validato lato server.
+
+## Regole:
+- minimo 3 caratteri
+- lettere consentite
+- numeri consentiti
+- spazi consentiti
+---------------------------------------------------------------------------------
+# Validazione Email
+L'applicazione verifica il formato dell'indirizzo email tramite espressione regolare.
+
+## Esempio formato valido:
+utente@email.com
+---------------------------------------------------------------------------------
+# Validazione Password
+## Regole implementate:
+- minimo 8 caratteri
+- almeno una lettera maiuscola
+- almeno una lettera minuscola
+- almeno un numero
+- almeno un simbolo
+
+## Caratteri non consentiti:
+- '
+- "
+- ;
+----------------------------------------------------------------------------------
+# Conferma Password
+Durante la registrazione l'utente deve inserire due volte la password.
+L'applicazione verifica che i due valori coincidano prima del salvataggio.
+----------------------------------------------------------------------------------
+
+## Normalizzazione Input
+
+Prima della validazione e del salvataggio:
+- username -> strip() + lower()
+- email -> strip() + lower()
+Le password non vengono modificate.
