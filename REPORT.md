@@ -216,3 +216,28 @@ Per garantire uniformità dei dati archiviati nel database è stata implementata
 - rimozione degli spazi iniziali e finali
 - conversione in minuscolo di username ed email
 La password non viene alterata per preservare esattamente il valore scelto dall'utente.
+----------------------------------------------------------------------------------------
+
+# Protezione CSRF
+È stata implementata una funzione di generazione dei token CSRF.
+
+## Tecnologia utilizzata:
+- secrets.token_hex(32)
+
+Ogni token viene memorizzato nella sessione dell'utente e sarà utilizzato per verificare la provenienza delle richieste POST.
+----------------------------------------------------------------------------------------
+
+# Verifica CSRF
+
+## Il controllo dei token CSRF viene eseguito tramite:
+hmac.compare_digest()
+invece dell'operatore ==.
+
+## Motivazione:
+L'utilizzo di compare_digest riduce il rischio di timing attack sul confronto delle stringhe.
+---------------------------------------------------------------------------------------
+
+# Form Registrazione
+È stato realizzato il form HTML della registrazione.
+
+Per rispettare il requisito di sicurezza CSRF è stato inserito un campo hidden contenente il token generato lato server.

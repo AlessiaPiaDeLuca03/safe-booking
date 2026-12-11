@@ -171,3 +171,26 @@ Prima della validazione e del salvataggio:
 - username -> strip() + lower()
 - email -> strip() + lower()
 Le password non vengono modificate.
+----------------------------------------------------------------------------------
+
+# Protezione CSRF
+
+## Implementata la generazione manuale del token CSRF tramite:
+- secrets.token_hex(32)
+
+Il token viene salvato nella sessione utente.
+----------------------------------------------------------------------------------
+
+# Verifica CSRF
+## Il token inviato dal form viene confrontato con quello salvato nella sessione utilizzando:
+hmac.compare_digest()
+per ridurre il rischio di timing attack.
+----------------------------------------------------------------------------------
+# Form Registrazione
+
+## Implementato il form di registrazione con:
+- username
+- email
+- password
+- conferma password
+Il form include un token CSRF nascosto.
